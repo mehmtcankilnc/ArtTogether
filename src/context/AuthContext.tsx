@@ -48,10 +48,12 @@ export default function AuthProvider({ children }: { children: ReactNode }) {
 
     loadtoken();
 
-    GoogleSignin.configure({
-      webClientId: GOOGLE_CLIENT_ID,
-      offlineAccess: true,
-    });
+    if (GOOGLE_CLIENT_ID) {
+      GoogleSignin.configure({
+        webClientId: GOOGLE_CLIENT_ID,
+        offlineAccess: true,
+      });
+    }
   }, []);
 
   useEffect(() => {

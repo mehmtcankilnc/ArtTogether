@@ -7,16 +7,16 @@ import { RootStackParamList } from '../navigation/types';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { SharedValue } from 'react-native-reanimated';
 import {
-  Edit,
-  Flag,
-  Information,
+  Edit1Outlined,
+  FlagOutlined,
+  InfoCircleOutlined,
   Logout,
-  Mail,
-  NotificationBell,
-  QuestionMark,
-  Settings,
-  Share,
-  User,
+  Mail1Outlined,
+  NotificationBellOutlined,
+  QuestionMarkCircleOutlined,
+  SettingsOutlined,
+  ShareOutlined,
+  PersonOutlined,
 } from 'smooth-icon';
 
 type Props = {
@@ -77,7 +77,7 @@ export default function Drawer({ active }: Props) {
               User ID: 5646
             </Text>
           </View>
-          <User size={64} color={'#1F1F1F'} />
+          <PersonOutlined size={64} color={'#1F1F1F'} />
         </View>
         <View className="w-full border-2 rounded-full border-action" />
         {/** Account Area */}
@@ -93,7 +93,7 @@ export default function Drawer({ active }: Props) {
           </Text>
           <View style={{ gap: rs(4), paddingLeft: rs(8) }}>
             <View className="flex-row items-center" style={{ gap: rs(12) }}>
-              <Edit color={'#1F1F1F'} />
+              <Edit1Outlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',
@@ -105,7 +105,7 @@ export default function Drawer({ active }: Props) {
               </Text>
             </View>
             <View className="flex-row items-center" style={{ gap: rs(12) }}>
-              <Settings color={'#1F1F1F'} />
+              <SettingsOutlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',
@@ -124,7 +124,7 @@ export default function Drawer({ active }: Props) {
               className="flex-row items-center"
               style={{ gap: rs(12) }}
             >
-              <NotificationBell dotColor="#1F1F1F" color={'#1F1F1F'} />
+              <NotificationBellOutlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',
@@ -150,7 +150,7 @@ export default function Drawer({ active }: Props) {
           </Text>
           <View style={{ gap: rs(4), paddingLeft: rs(8) }}>
             <View className="flex-row items-center" style={{ gap: rs(12) }}>
-              <QuestionMark color={'#1F1F1F'} />
+              <QuestionMarkCircleOutlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',
@@ -162,7 +162,7 @@ export default function Drawer({ active }: Props) {
               </Text>
             </View>
             <View className="flex-row items-center" style={{ gap: rs(12) }}>
-              <Information color={'#1F1F1F'} />
+              <InfoCircleOutlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',
@@ -188,7 +188,7 @@ export default function Drawer({ active }: Props) {
           </Text>
           <View style={{ gap: rs(4), paddingLeft: rs(8) }}>
             <View className="flex-row items-center" style={{ gap: rs(12) }}>
-              <Share color={'#1F1F1F'} />
+              <ShareOutlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',
@@ -200,7 +200,7 @@ export default function Drawer({ active }: Props) {
               </Text>
             </View>
             <View className="flex-row items-center" style={{ gap: rs(12) }}>
-              <Flag color={'#1F1F1F'} />
+              <FlagOutlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',
@@ -212,7 +212,7 @@ export default function Drawer({ active }: Props) {
               </Text>
             </View>
             <View className="flex-row items-center" style={{ gap: rs(12) }}>
-              <Mail color={'#1F1F1F'} />
+              <Mail1Outlined color={'#1F1F1F'} />
               <Text
                 style={{
                   fontFamily: 'Nunito-Regular',

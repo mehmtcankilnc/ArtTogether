@@ -14,7 +14,7 @@ import Animated, {
   FadeIn,
   FadeOut,
 } from 'react-native-reanimated';
-import { Plus, Easel, Grid } from 'smooth-icon';
+import { Plus, EaselOutlined, AppsOutlined } from 'smooth-icon';
 
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
 
@@ -171,7 +171,7 @@ export default function FloatingActionButton({
         style={[thirdIcon, thirdWidthStyle, { zIndex: 2 }]}
       >
         <View className="w-16 h-16 justify-center items-center">
-          <Easel size={30} color="#1F1F1F" />
+          <EaselOutlined size={30} color="#1F1F1F" />
         </View>
         <Animated.Text
           style={[
@@ -189,7 +189,7 @@ export default function FloatingActionButton({
         style={[secondIcon, secondWidthStyle, { zIndex: 2 }]}
       >
         <View className="w-16 h-16 justify-center items-center">
-          <Grid size={30} color="#1F1F1F" />
+          <AppsOutlined size={30} color="#1F1F1F" />
         </View>
         <Animated.Text
           style={[

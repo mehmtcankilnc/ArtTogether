@@ -10,7 +10,11 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { NotificationBell, Menu, Magnify } from 'smooth-icon';
+import {
+  NotificationBellOutlined,
+  MenuRight,
+  MagnifyOutlined,
+} from 'smooth-icon';
 
 type Props = {
   searchText: string;
@@ -55,12 +59,8 @@ export default function Header({ searchText, setSearchText, active }: Props) {
             Welcome, {isGuest ? 'Guest User' : user?.name}
           </Text>
           <View className="flex-row items-center" style={{ gap: rs(12) }}>
-            <NotificationBell
-              size={iconSize}
-              color={'#FDFDFD'}
-              dotColor={'#2D5A7B'}
-            />
-            <Menu
+            <NotificationBellOutlined size={iconSize} color={'#FDFDFD'} />
+            <MenuRight
               onPress={() => {
                 active.value = true;
               }}
@@ -83,7 +83,7 @@ export default function Header({ searchText, setSearchText, active }: Props) {
         placeholder="Search projects"
         value={searchText}
         handleTextChange={setSearchText}
-        rightIcon={<Magnify size={24} color={'#1F1F1F'} />}
+        rightIcon={<MagnifyOutlined size={24} color={'#1F1F1F'} />}
       />
     </Animated.View>
   );

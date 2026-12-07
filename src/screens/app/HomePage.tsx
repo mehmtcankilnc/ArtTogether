@@ -18,7 +18,7 @@ import SystemNavigationBar from 'react-native-system-navigation-bar';
 import FloatingActionButton from '../../components/FloatingActionButton';
 import { Storage } from '../../utils/storage';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { RootStackParamList } from '../../navigation/types';
+import { AppStackParamList, RootStackParamList } from '../../navigation/types';
 import CreatedProjectModal from '../../components/CreatedProjectModal';
 import CreateModal from '../../components/CreateModal';
 import { useAuth } from '../../context/AuthContext';
@@ -45,6 +45,8 @@ export default function HomePage() {
   const [searchText, setSearchText] = useState('');
   const navigation =
     useNavigation<NativeStackNavigationProp<RootStackParamList>>();
+  const appNavigation =
+    useNavigation<NativeStackNavigationProp<AppStackParamList>>();
 
   const active = useSharedValue(false);
   const progress = useDerivedValue(() => {
@@ -175,6 +177,16 @@ export default function HomePage() {
               </Pressable>
               <Pressable onPress={() => setCreatedModalVisible(true)}>
                 <Text>debug modal</Text>
+              </Pressable>
+              <Pressable
+                onPress={() =>
+                  appNavigation.navigate('CanvasStack', {
+                    screen: 'Canvas',
+                    params: { projectId: 'local-test-board' },
+                  })
+                }
+              >
+                <Text>Open Test Whiteboard</Text>
               </Pressable>
               <FlatList<Project | number>
                 data={loading ? SKELETON_DATA : projects}

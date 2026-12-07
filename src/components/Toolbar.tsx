@@ -3,10 +3,10 @@ import { Pressable, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useResponsive } from '../hooks/useResponsive';
 import {
-  Brush,
-  Clear,
-  ColorPalette,
-  Eraser,
+  BrushOutlined,
+  ClearOutlined,
+  PaletteOutlined,
+  EraserOutlined,
   Move,
   Redo,
   Undo,
@@ -114,7 +114,7 @@ export default function Toolbar({
                 setPropertiesModalVisible(true);
               }}
             >
-              <Brush
+              <BrushOutlined
                 size={32}
                 color={activeMode === 'draw' ? '#EFC130' : '#1F1F1F'}
               />
@@ -127,7 +127,7 @@ export default function Toolbar({
                 setPropertiesModalVisible(true);
               }}
             >
-              <Eraser
+              <EraserOutlined
                 size={32}
                 color={activeMode === 'erase' ? '#EFC130' : '#1F1F1F'}
               />
@@ -137,7 +137,7 @@ export default function Toolbar({
               style={{ width: rs(50), height: rs(50) }}
               onPress={() => setColorPickerVisible(prev => !prev)}
             >
-              <ColorPalette
+              <PaletteOutlined
                 size={32}
                 color={colorPickerVisible ? '#EFC130' : '#1F1F1F'}
               />
@@ -161,7 +161,7 @@ export default function Toolbar({
               style={{ width: rs(50), height: rs(50) }}
               onPress={() => setConfirmationModalVisible(true)}
             >
-              <Clear size={32} color={'#1F1F1F'} />
+              <ClearOutlined size={32} color={'#1F1F1F'} />
             </Pressable>
           </ScrollView>
         </View>

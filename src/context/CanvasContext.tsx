@@ -20,6 +20,20 @@ interface CanvasContextType {
 
 const CanvasContext = createContext<CanvasContextType | undefined>(undefined);
 
+const getMockProject = (projectId: string): ProjectDetails => ({
+  projectId,
+  projectName: 'Local Test Board',
+  invitationLink: '',
+  deepLink: '',
+  createdAt: new Date().toISOString(),
+  updatedAt: new Date().toISOString(),
+  isOwner: true,
+  width: '1920',
+  height: '1080',
+  backgroundColor: '#ffffff',
+  swatches: [],
+});
+
 export default function CanvasProvider({ children }: { children: ReactNode }) {
   const { authenticatedFetch, accessToken } = useAuth();
 
@@ -46,9 +60,12 @@ export default function CanvasProvider({ children }: { children: ReactNode }) {
             'Proje detayları alınamadı. HTTP Status:',
             response.status,
           );
+          setActiveProject(getMockProject(projectId));
         }
       } catch (error) {
         console.error('Fetch Hatası:', error);
+        // TEMP: backend not running, fall back to a local mock project so the canvas is still usable
+        setActiveProject(getMockProject(projectId));
       } finally {
         setLoading(false);
       }

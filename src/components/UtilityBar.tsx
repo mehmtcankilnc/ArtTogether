@@ -3,12 +3,12 @@ import { View, Pressable, useWindowDimensions } from 'react-native';
 import React, { useEffect, useState } from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
-  DocumentDownload,
-  Home,
-  LeftCircleArrow,
-  RightCircleArrow,
-  Share,
-  ThreeDot,
+  FileDownloadOutlined,
+  HomeOutlined,
+  ChevronLeftCircleOutlined,
+  ChevronRightCircleOutlined,
+  ShareOutlined,
+  ThreeDotsOutlined,
 } from 'smooth-icon';
 import { useResponsive } from '../hooks/useResponsive';
 import Animated, {
@@ -114,7 +114,7 @@ export default function UtilityBar({ onBack }: Props) {
               style={{ height: rs(50), width: rs(40) }}
               className="justify-center items-center"
             >
-              <Home color={'#1F1F1F'} />
+              <HomeOutlined color={'#1F1F1F'} />
             </AnimatedPressable>
             <Animated.Text
               numberOfLines={1}
@@ -133,19 +133,19 @@ export default function UtilityBar({ onBack }: Props) {
                 className={`items-center justify-center w-10`}
                 style={{ height: rs(50) }}
               >
-                <DocumentDownload color={'#1F1F1F'} />
+                <FileDownloadOutlined color={'#1F1F1F'} />
               </AnimatedPressable>
               <AnimatedPressable
                 className={`items-center justify-center w-10`}
                 style={{ height: rs(50) }}
               >
-                <Share color={'#1F1F1F'} />
+                <ShareOutlined color={'#1F1F1F'} />
               </AnimatedPressable>
               <AnimatedPressable
                 className={`items-center justify-center w-10`}
                 style={{ height: rs(50) }}
               >
-                <ThreeDot color={'#1F1F1F'} />
+                <ThreeDotsOutlined color={'#1F1F1F'} />
               </AnimatedPressable>
             </View>
           </Animated.View>
@@ -155,9 +155,9 @@ export default function UtilityBar({ onBack }: Props) {
             onPress={handlePress}
           >
             {isMenuOpen ? (
-              <LeftCircleArrow color={'#1F1F1F'} />
+              <ChevronLeftCircleOutlined color={'#1F1F1F'} />
             ) : (
-              <RightCircleArrow color={'#1F1F1F'} />
+              <ChevronRightCircleOutlined color={'#1F1F1F'} />
             )}
           </Pressable>
         </Animated.View>

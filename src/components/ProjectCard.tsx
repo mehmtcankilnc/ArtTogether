@@ -8,10 +8,10 @@ import { AppStackParamList } from '../navigation/types';
 import { Project } from '../data/types';
 import {
   Clock,
-  Information,
+  Info as Information,
   MultipleImages,
-  People,
-  RightCircleArrow,
+  People1 as People,
+  ChevronRightCircle as RightCircleArrow,
 } from 'smooth-icon';
 
 type Props = {
